@@ -1,12 +1,14 @@
 {
-  "name": "ADKQ 软件源",
+  "name": "Tianyss软件源",
   "identifier": "com.y.aimultiopen.source",
   "subtitle": "ADKQ 控制器 iOS 版",
   "description": "ADKQ i版官方软件源，全能签添加后可下载签名安装。IPA 构建中，下载地址为占位，正式包发布后更新。",
   "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon.png",
   "website": "https://github.com/tyss520/ADKQ-Releases",
   "tintColor": "5b5bd6",
-  "featuredApps": ["com.y.aimultiopen"],
+  "featuredApps": [
+    "com.y.aimultiopen"
+  ],
   "apps": [
     {
       "name": "ADKQ",

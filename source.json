@@ -2,7 +2,7 @@
   "name": "Tianyss软件源",
   "identifier": "com.y.aimultiopen.source",
   "subtitle": "ADKQ 控制器 iOS 版",
-  "description": "ADKQ i版官方软件源，全能签添加后可下载签名安装。",
+  "description": "ADKQ i版官方软件源，全能签添加后可下载签名安装。未签名 IPA，覆盖安装勿删旧 App。",
   "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon.png",
   "website": "https://github.com/tyss520/ADKQ-Releases",
   "tintColor": "5b5bd6",
@@ -15,7 +15,7 @@
       "bundleIdentifier": "com.y.aimultiopen",
       "developerName": "Y",
       "subtitle": "控制器",
-      "localizedDescription": "ADKQ 控制器 iOS 版，多账号管理。未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。",
+      "localizedDescription": "ADKQ 控制器 iOS 版，多账号管理。未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。未真机验。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
@@ -23,16 +23,16 @@
         {
           "version": "2.9.67.03",
           "buildVersion": "281",
-          "date": "2026-12-17T22:20:42Z",
-          "versionDate": "2026-12-17T22:20:42Z",
-          "localizedDescription": "v2.9.67.03 build 281，未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。未真机验。",
+          "date": "2026-12-17T22:20:30Z",
+          "versionDate": "2026-12-17T22:20:30Z",
+          "localizedDescription": "v2.9.67.03 build 281，未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。SHA-256 405bc36dc10d59bd984856c22c26a5e33d171bdb3b5ad468fe397c13649d6dbd。未真机验。",
           "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.03/ADKQ-2.9.67.03.ipa",
           "size": 3546118,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ],
       "version": "2.9.67.03",
-      "versionDate": "2026-12-17T22:20:42Z",
+      "versionDate": "2026-12-17T22:20:30Z",
       "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.03/ADKQ-2.9.67.03.ipa",
       "size": 3546118
     }

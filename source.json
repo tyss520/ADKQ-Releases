@@ -2,7 +2,7 @@
   "name": "Tianyss软件源",
   "identifier": "com.y.aimultiopen.source",
   "subtitle": "ADKQ 控制器 iOS 版",
-  "description": "ADKQ i版官方软件源，全能签添加后可下载签名安装。IPA 构建中，下载地址为占位，正式包发布后更新。",
+  "description": "ADKQ i版官方软件源，全能签添加后可下载签名安装。",
   "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon.png",
   "website": "https://github.com/tyss520/ADKQ-Releases",
   "tintColor": "5b5bd6",
@@ -15,26 +15,26 @@
       "bundleIdentifier": "com.y.aimultiopen",
       "developerName": "Y",
       "subtitle": "控制器",
-      "localizedDescription": "ADKQ 控制器 iOS 版，多账号管理。IPA 构建中，占位版本请勿下载，正式包发布后更新下载地址。",
+      "localizedDescription": "ADKQ 控制器 iOS 版，多账号管理。未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
       "versions": [
         {
-          "version": "2.9.66",
-          "buildVersion": "277",
-          "date": "2026-12-18T00:00:00Z",
-          "versionDate": "2026-12-18T00:00:00Z",
-          "localizedDescription": "占位：IPA 未出，正式包发布后更新 downloadURL 与 size。",
-          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.66/ADKQ-2.9.66.ipa",
-          "size": 0,
+          "version": "2.9.67.03",
+          "buildVersion": "281",
+          "date": "2026-12-17T22:20:42Z",
+          "versionDate": "2026-12-17T22:20:42Z",
+          "localizedDescription": "v2.9.67.03 build 281，未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.03/ADKQ-2.9.67.03.ipa",
+          "size": 3546118,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "2.9.66",
-      "versionDate": "2026-12-18T00:00:00Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.66/ADKQ-2.9.66.ipa",
-      "size": 0
+      "version": "2.9.67.03",
+      "versionDate": "2026-12-17T22:20:42Z",
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.03/ADKQ-2.9.67.03.ipa",
+      "size": 3546118
     }
   ],
   "news": []

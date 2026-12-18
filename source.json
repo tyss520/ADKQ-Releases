@@ -21,6 +21,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.9.67.12",
+          "buildVersion": "290",
+          "date": "2026-12-18T02:13:44Z",
+          "versionDate": "2026-12-18T02:13:44Z",
+          "localizedDescription": "v2.9.67.12 build 290，卡片图标防闪（站点图标首帧占位、GIF不重复启停、无变化不重绘），未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。SHA-256 9a0c935c16a19e01f4c33e9316343fb944e6c480f4c20d6f79858ae32b176b08。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.12/ADKQ-2.9.67.12.ipa",
+          "size": 6644736,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.9.67.10",
           "buildVersion": "288",
           "date": "2026-12-18T01:51:30Z",
@@ -91,10 +101,10 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.9.67.08",
+      "version": "2.9.67.12",
       "versionDate": "2026-12-18T01:38:33Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.08/ADKQ-2.9.67.08.ipa",
-      "size": 6638722
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.12/ADKQ-2.9.67.12.ipa",
+      "size": 6644736
     }
   ],
   "news": []

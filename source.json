@@ -21,6 +21,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.9.67.07",
+          "buildVersion": "285",
+          "date": "2026-12-18T01:34:03Z",
+          "versionDate": "2026-12-18T01:34:03Z",
+          "localizedDescription": "v2.9.67.07 build 285，下载位置默认系统下载文件夹、设置显示实际路径，未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。SHA-256 b8c3bbffbae69c7574354216061ad94761729b7bcee5ec41f5c85efefbe32b6c。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.07/ADKQ-2.9.67.07.ipa",
+          "size": 6640931,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.9.67.06",
           "buildVersion": "284",
           "date": "2026-12-18T01:20:09Z",

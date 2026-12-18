@@ -21,6 +21,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.9.67.27",
+          "buildVersion": "305",
+          "date": "2026-12-18T05:26:51Z",
+          "versionDate": "2026-12-18T05:26:51Z",
+          "localizedDescription": "v2.9.67.27 build 305，scrypt 读取对齐（信封解析 kdf N/r/p、缺失默认旧参、越界拒绝，写入仍旧参），未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。SHA-256 b054c8c92d862c69b8bc195be83665f1ece8e96595ae1464dd8d6ed11ba1b70d。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.27/ADKQ-2.9.67.27.ipa",
+          "size": 6646492,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.9.67.26",
           "buildVersion": "304",
           "date": "2026-12-18T04:43:25Z",

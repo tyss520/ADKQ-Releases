@@ -21,6 +21,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.9.67.22",
+          "buildVersion": "300",
+          "date": "2026-12-18T03:18:40Z",
+          "versionDate": "2026-12-18T03:18:40Z",
+          "localizedDescription": "v2.9.67.22 build 300，更新页当前版本+版本信息、新UI去冗余删死文案键、卡片名字稳定、设置底部换位，未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。SHA-256 b1c2a4ba6b27e40bc7e4160ef7fb1cad43ec18590791be576afa21a0fd1a333f。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.22/ADKQ-2.9.67.22.ipa",
+          "size": 6666830,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.9.67.18",
           "buildVersion": "296",
           "date": "2026-12-18T02:57:40Z",

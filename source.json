@@ -21,6 +21,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.9.67.18",
+          "buildVersion": "296",
+          "date": "2026-12-18T02:57:40Z",
+          "versionDate": "2026-12-18T02:57:40Z",
+          "localizedDescription": "v2.9.67.18 build 296，GPT/Gemini 官方图标（manifest/PNG兜底、缓存换代）+ 编译错修复，未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。SHA-256 b13ae25e67872e7a66f53571ed69d5f7524b4c362f8576ab98520be874541918。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.18/ADKQ-2.9.67.18.ipa",
+          "size": 6659774,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.9.67.14",
           "buildVersion": "292",
           "date": "2026-12-18T02:21:24Z",
@@ -111,10 +121,10 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.9.67.12",
+      "version": "2.9.67.18",
       "versionDate": "2026-12-18T01:38:33Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.12/ADKQ-2.9.67.12.ipa",
-      "size": 6644736
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.18/ADKQ-2.9.67.18.ipa",
+      "size": 6659774
     }
   ],
   "news": []

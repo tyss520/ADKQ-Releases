@@ -21,6 +21,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.9.67.25",
+          "buildVersion": "303",
+          "date": "2026-12-18T04:13:02Z",
+          "versionDate": "2026-12-18T04:13:02Z",
+          "localizedDescription": "v2.9.67.25 build 303，单聊页撤下9钮工具行只留顶部五位、其余收进刷新长按菜单，含.24安全换新，未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。SHA-256 4d680b78053c3813b12407cf0950726911ca2f47acf8e22d5f29d314479f3ba8。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.25/ADKQ-2.9.67.25.ipa",
+          "size": 6648320,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.9.67.23",
           "buildVersion": "301",
           "date": "2026-12-18T03:55:31Z",

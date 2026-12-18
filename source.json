@@ -21,6 +21,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.9.67.31",
+          "buildVersion": "309",
+          "date": "2026-12-18T12:15:57Z",
+          "versionDate": "2026-12-18T12:15:57Z",
+          "localizedDescription": "v2.9.67.31 build 309，Pale Crystal 布局第二批+导入限量读取，未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。SHA-256 251f2df46fa0da3a044897c62a5948f7090f717c7e085cfbc1575f605c00e92d。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.31/ADKQ-2.9.67.31.ipa",
+          "size": 6665674,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.9.67.30",
           "buildVersion": "308",
           "date": "2026-12-18T10:38:00Z",

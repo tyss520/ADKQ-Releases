@@ -15,11 +15,21 @@
       "bundleIdentifier": "com.y.aimultiopen.new",
       "developerName": "Y",
       "subtitle": "控制器 新版",
-      "localizedDescription": "AIDKnew 0.00.15 build15，UI整页重做：账号/添加/设置/单聊单页互斥，设置独立整页六组去半屏抽屉，高级设置标题去重，底栏胶囊居中，顶部实色不裁切，Pale Crystal配色。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 425ae49e66f637225cff78024bccd789e79cb69cd9bf228f1cd6f19de35c2e14。未真机验。",
+      "localizedDescription": "AIDKnew 0.00.16 build16，配色全换 Pale Crystal 新UI：浅底#EEF3FB、深底#141A33、主紫#7C6CF0，卡片/胶囊/按钮/文字/开关/分组标题全换不留旧蓝紫。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 5aba50503a7a583a68438f30e2a1ed1702726484c8133096256b70edfcab527b。未真机验。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon-new.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.00.16",
+          "buildVersion": "16",
+          "date": "2026-12-19T17:43:08Z",
+          "versionDate": "2026-12-19T17:43:08Z",
+          "localizedDescription": "AIDKnew 0.00.16 build16，配色全换 Pale Crystal 新UI：浅底#EEF3FB、深底#141A33、主紫#7C6CF0，卡片/胶囊/按钮/文字/开关/分组标题全换不留旧蓝紫。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 5aba50503a7a583a68438f30e2a1ed1702726484c8133096256b70edfcab527b。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.16/AIDKnew-0.00.16.ipa",
+          "size": 6053368,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.00.15",
           "buildVersion": "15",

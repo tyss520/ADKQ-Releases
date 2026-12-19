@@ -21,6 +21,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.00.03",
+          "buildVersion": "3",
+          "date": "2026-12-19T05:46:00Z",
+          "versionDate": "2026-12-19T05:46:00Z",
+          "localizedDescription": "AIDKnew 0.00.03 build3，Google短文案逐字「Google 不允许应用内登录。请用系统浏览器登录后导入 Cookie。」+头像39×52，未签名 IPA，全能签自签，与旧版隔离并存。SHA-256 809fde3a26bc9c7fc86a1e13ade11d85afd2a7eee2c77771e791e60c7575806c。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.03/AIDKnew-0.00.03.ipa",
+          "size": 6120790,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.00.02",
           "buildVersion": "2",
           "date": "2026-12-19T05:32:00Z",
@@ -41,10 +51,10 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.00.02",
-      "versionDate": "2026-12-19T04:02:39Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.02/AIDKnew-0.00.02.ipa",
-      "size": 6120780
+      "version": "0.00.03",
+      "versionDate": "2026-12-19T05:46:00Z",
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.03/AIDKnew-0.00.03.ipa",
+      "size": 6120790
     },
     {
       "name": "ADKQ旧版",

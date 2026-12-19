@@ -171,11 +171,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.00.14",
-      "versionDate": "2026-12-19T16:13:49Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.14/AIDKnew-0.00.14.ipa",
-      "size": 6109759,
-      "buildVersion": "14"
+      "version": "0.00.18",
+      "versionDate": "2026-12-19T18:02:15Z",
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.18/AIDKnew-0.00.18.ipa",
+      "size": 6044151,
+      "buildVersion": "18"
     },
     {
       "name": "ADKQ旧版",

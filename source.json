@@ -21,6 +21,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.00.08",
+          "buildVersion": "8",
+          "date": "2026-12-19T06:12:26Z",
+          "versionDate": "2026-12-19T06:12:26Z",
+          "localizedDescription": "AIDKnew 0.00.08 build8，设置六组卡间距，未签名 IPA，全能签自签，与旧版隔离并存。SHA-256 721550a0f3a0a788865b86589444fdea51e4bb71e94b1a72f5e554c84ef4fa4e。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.08/AIDKnew-0.00.08.ipa",
+          "size": 6121840,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.00.07",
           "buildVersion": "7",
           "date": "2026-12-19T06:08:03Z",
@@ -81,10 +91,10 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.00.07",
-      "versionDate": "2026-12-19T06:08:03Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.07/AIDKnew-0.00.07.ipa",
-      "size": 6121838
+      "version": "0.00.08",
+      "versionDate": "2026-12-19T06:12:26Z",
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.08/AIDKnew-0.00.08.ipa",
+      "size": 6121840
     },
     {
       "name": "ADKQ旧版",

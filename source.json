@@ -131,11 +131,21 @@
       "bundleIdentifier": "com.y.aimultiopen",
       "developerName": "Y",
       "subtitle": "控制器 旧版",
-      "localizedDescription": "ADKQ 控制器 iOS 版，多账号管理。未签名 IPA，全能签加证书自签，覆盖安装勿删旧 App。未真机验。",
+      "localizedDescription": "ADKQ旧版 v2.9.67.55 build333，桌面名改ADKQ旧版+恢复旧图标，与新版AIDKnew区分，未签名 IPA，全能签自签，覆盖安装勿删旧App。SHA-256 caec183bc5688e209205d5157d0c320cf64eefde168a39230bdd43db431c7eae。未真机验。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
       "versions": [
+        {
+          "version": "2.9.67.55",
+          "buildVersion": "333",
+          "date": "2026-12-19T12:00:25Z",
+          "versionDate": "2026-12-19T12:00:25Z",
+          "localizedDescription": "ADKQ旧版 v2.9.67.55 build333，桌面名改ADKQ旧版+恢复旧图标，与新版AIDKnew区分，未签名 IPA，全能签自签，覆盖安装勿删旧App。SHA-256 caec183bc5688e209205d5157d0c320cf64eefde168a39230bdd43db431c7eae。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/v2.9.67.55/ADKQ-2.9.67.55.ipa",
+          "size": 3929667,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.9.67.32",
           "buildVersion": "310",

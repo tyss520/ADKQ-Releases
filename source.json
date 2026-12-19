@@ -15,11 +15,21 @@
       "bundleIdentifier": "com.y.aimultiopen.new",
       "developerName": "Y",
       "subtitle": "控制器 新版",
-      "localizedDescription": "AIDKnew 0.00.13 build13，桌面名AIDKnew修正+设置顶部/深色重影修复+加载保活折叠4/6/8/不限+单聊箭头区分，未签名 IPA，全能签自签，与旧版隔离并存。SHA-256 299a59d160d2d36ce7c0be8b7956318a290b2096ce16dda9f41cdb7a0f02b91f。未真机验。",
+      "localizedDescription": "AIDKnew 0.00.14 build14，新版图标改圆角透明底、去掉四个白色角，水晶星原图不变；软件源图标圆角透明，包内图标四角淡蓝延展、系统圆角遮罩无白角。未签名 IPA，全能签自签，与旧版隔离并存。SHA-256 e967c2114e8345cb6341c545944e3553897ea3f4a4fb9bd7ec4344613362f828。未真机验。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon-new.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.00.14",
+          "buildVersion": "14",
+          "date": "2026-12-19T16:13:49Z",
+          "versionDate": "2026-12-19T16:13:49Z",
+          "localizedDescription": "AIDKnew 0.00.14 build14，新版图标改圆角透明底、去掉四个白色角，水晶星原图不变；软件源图标圆角透明，包内图标四角淡蓝延展、系统圆角遮罩无白角。未签名 IPA，全能签自签，与旧版隔离并存。SHA-256 e967c2114e8345cb6341c545944e3553897ea3f4a4fb9bd7ec4344613362f828。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.14/AIDKnew-0.00.14.ipa",
+          "size": 6109759,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.00.13",
           "buildVersion": "13",
@@ -121,10 +131,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.00.13",
-      "versionDate": "2026-12-19T11:57:35Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.13/AIDKnew-0.00.13.ipa",
-      "size": 6128898
+      "version": "0.00.14",
+      "versionDate": "2026-12-19T16:13:49Z",
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.14/AIDKnew-0.00.14.ipa",
+      "size": 6109759,
+      "buildVersion": "14"
     },
     {
       "name": "ADKQ旧版",

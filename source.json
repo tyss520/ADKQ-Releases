@@ -15,11 +15,21 @@
       "bundleIdentifier": "com.y.aimultiopen.new",
       "developerName": "Y",
       "subtitle": "控制器 新版",
-      "localizedDescription": "AIDKnew 0.00.14 build14，新版图标改圆角透明底、去掉四个白色角，水晶星原图不变；软件源图标圆角透明，包内图标四角淡蓝延展、系统圆角遮罩无白角。未签名 IPA，全能签自签，与旧版隔离并存。SHA-256 e967c2114e8345cb6341c545944e3553897ea3f4a4fb9bd7ec4344613362f828。未真机验。",
+      "localizedDescription": "AIDKnew 0.00.15 build15，UI整页重做：账号/添加/设置/单聊单页互斥，设置独立整页六组去半屏抽屉，高级设置标题去重，底栏胶囊居中，顶部实色不裁切，Pale Crystal配色。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 425ae49e66f637225cff78024bccd789e79cb69cd9bf228f1cd6f19de35c2e14。未真机验。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon-new.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.00.15",
+          "buildVersion": "15",
+          "date": "2026-12-19T17:34:27Z",
+          "versionDate": "2026-12-19T17:34:27Z",
+          "localizedDescription": "AIDKnew 0.00.15 build15，UI整页重做：账号/添加/设置/单聊单页互斥，设置独立整页六组去半屏抽屉，高级设置标题去重，底栏胶囊居中，顶部实色不裁切，Pale Crystal配色。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 425ae49e66f637225cff78024bccd789e79cb69cd9bf228f1cd6f19de35c2e14。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.15/AIDKnew-0.00.15.ipa",
+          "size": 6053843,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.00.14",
           "buildVersion": "14",

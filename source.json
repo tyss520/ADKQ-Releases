@@ -15,11 +15,21 @@
       "bundleIdentifier": "com.y.aimultiopen.new",
       "developerName": "Y",
       "subtitle": "控制器 新版",
-      "localizedDescription": "AIDKnew 控制器新版 iOS，多账号管理。新 bundleId 与旧版隔离并存，旧版导入登录信息验通前旧版不封存。未签名 IPA，全能签加证书自签。未真机验。",
+      "localizedDescription": "AIDKnew 0.00.09 build9，导入sheet实色底+搜索转场淡入，未签名 IPA，全能签自签，与旧版隔离并存。SHA-256 8cdcb6f3da108e8a1a1f65170d5510a6415dd47fcd7b4b55a722c0e2a58c3c67。未真机验。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon-new.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.00.09",
+          "buildVersion": "9",
+          "date": "2026-12-19T06:17:53Z",
+          "versionDate": "2026-12-19T06:17:53Z",
+          "localizedDescription": "AIDKnew 0.00.09 build9，导入sheet实色底+搜索转场淡入，未签名 IPA，全能签自签，与旧版隔离并存。SHA-256 8cdcb6f3da108e8a1a1f65170d5510a6415dd47fcd7b4b55a722c0e2a58c3c67。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.09/AIDKnew-0.00.09.ipa",
+          "size": 6123111,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.00.08",
           "buildVersion": "8",
@@ -91,10 +101,10 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.00.08",
-      "versionDate": "2026-12-19T06:12:26Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.08/AIDKnew-0.00.08.ipa",
-      "size": 6121840
+      "version": "0.00.09",
+      "versionDate": "2026-12-19T06:17:53Z",
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.09/AIDKnew-0.00.09.ipa",
+      "size": 6123111
     },
     {
       "name": "ADKQ旧版",

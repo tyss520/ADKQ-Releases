@@ -15,11 +15,21 @@
       "bundleIdentifier": "com.y.aimultiopen.new",
       "developerName": "Y",
       "subtitle": "控制器 新版",
-      "localizedDescription": "AIDKnew 0.00.18 build18，单聊顶部三位（返回/中间备注名/刷新），中间点击改备注名，长按切号。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 1a16e920fb793d6dab85faf60f5d35a376ff3b605096ca9e201cb51d0ca3ba85。未真机验。",
+      "localizedDescription": "AIDKnew 0.00.19 build19，网页内加号点击修复（边缘条收窄不吞输入框加号/发送）、头像切换与按钮防卡顿（并行预热、连点防抖）。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 0a807727cd63a667dbb90c4b12c96ccaf5e533a919213b6e309272635e20f576。未真机验。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon-new.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.00.19",
+          "buildVersion": "19",
+          "date": "2026-12-19T19:01:25Z",
+          "versionDate": "2026-12-19T19:01:25Z",
+          "localizedDescription": "AIDKnew 0.00.19 build19，网页内加号点击修复（边缘条收窄不吞输入框加号/发送）、头像切换与按钮防卡顿（并行预热、连点防抖）。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 0a807727cd63a667dbb90c4b12c96ccaf5e533a919213b6e309272635e20f576。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.19/AIDKnew-0.00.19.ipa",
+          "size": 6050740,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.00.18",
           "buildVersion": "18",
@@ -171,11 +181,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.00.18",
-      "versionDate": "2026-12-19T18:02:15Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.18/AIDKnew-0.00.18.ipa",
-      "size": 6044151,
-      "buildVersion": "18"
+      "version": "0.00.19",
+      "versionDate": "2026-12-19T19:01:25Z",
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.19/AIDKnew-0.00.19.ipa",
+      "size": 6050740,
+      "buildVersion": "19"
     },
     {
       "name": "ADKQ旧版",

@@ -21,6 +21,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.00.06",
+          "buildVersion": "6",
+          "date": "2026-12-19T06:02:49Z",
+          "versionDate": "2026-12-19T06:02:49Z",
+          "localizedDescription": "AIDKnew 0.00.06 build6，底栏三钮胶囊边距14对齐，未签名 IPA，全能签自签，与旧版隔离并存。SHA-256 a203be8818bbd56424cdb37e253db0d371d80cefef558da770c038bf1e0b7ee7。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.06/AIDKnew-0.00.06.ipa",
+          "size": 6121833,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.00.05",
           "buildVersion": "5",
           "date": "2026-12-19T05:56:29Z",
@@ -61,10 +71,10 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.00.05",
-      "versionDate": "2026-12-19T05:56:29Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.05/AIDKnew-0.00.05.ipa",
-      "size": 6121226
+      "version": "0.00.06",
+      "versionDate": "2026-12-19T06:02:49Z",
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.06/AIDKnew-0.00.06.ipa",
+      "size": 6121833
     },
     {
       "name": "ADKQ旧版",

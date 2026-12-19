@@ -21,6 +21,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.00.02",
+          "buildVersion": "2",
+          "date": "2026-12-19T05:32:00Z",
+          "versionDate": "2026-12-19T05:32:00Z",
+          "localizedDescription": "AIDKnew 0.00.02 build2，删除红钮自绘弹窗+前进后退置灰，未签名 IPA，全能签自签，与旧版隔离并存。SHA-256 000b7f51c39584ca8a13631958f45de2b51eeeb37845feec6306be8fd0a4ea71。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.02/AIDKnew-0.00.02.ipa",
+          "size": 6120780,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.00.01",
           "buildVersion": "1",
           "date": "2026-12-19T04:02:39Z",
@@ -31,13 +41,13 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.00.01",
+      "version": "0.00.02",
       "versionDate": "2026-12-19T04:02:39Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.01/AIDKnew-0.00.01.ipa",
-      "size": 6113771
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.02/AIDKnew-0.00.02.ipa",
+      "size": 6120780
     },
     {
-      "name": "ADKQ",
+      "name": "ADKQ旧版",
       "bundleIdentifier": "com.y.aimultiopen",
       "developerName": "Y",
       "subtitle": "控制器 旧版",

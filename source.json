@@ -15,11 +15,21 @@
       "bundleIdentifier": "com.y.aimultiopen.new",
       "developerName": "Y",
       "subtitle": "控制器 新版",
-      "localizedDescription": "AIDKnew 0.00.16 build16，配色全换 Pale Crystal 新UI：浅底#EEF3FB、深底#141A33、主紫#7C6CF0，卡片/胶囊/按钮/文字/开关/分组标题全换不留旧蓝紫。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 5aba50503a7a583a68438f30e2a1ed1702726484c8133096256b70edfcab527b。未真机验。",
+      "localizedDescription": "AIDKnew 0.00.17 build17，添加账号页智能体名单首屏（Muse/Gemini/Gemini2/Grok/豆包/千问/DeepSeek/Kimi/ChatGPT+自定义网址），选中自动填站点与图标、名字可改。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 6c8d0f6c64d780385ea7cbb43cf197300ffbee24240c7079dcec0ed69d4d1b30。未真机验。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon-new.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.00.17",
+          "buildVersion": "17",
+          "date": "2026-12-19T17:57:23Z",
+          "versionDate": "2026-12-19T17:57:23Z",
+          "localizedDescription": "AIDKnew 0.00.17 build17，添加账号页智能体名单首屏（Muse/Gemini/Gemini2/Grok/豆包/千问/DeepSeek/Kimi/ChatGPT+自定义网址），选中自动填站点与图标、名字可改。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 6c8d0f6c64d780385ea7cbb43cf197300ffbee24240c7079dcec0ed69d4d1b30。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.17/AIDKnew-0.00.17.ipa",
+          "size": 6054275,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.00.16",
           "buildVersion": "16",

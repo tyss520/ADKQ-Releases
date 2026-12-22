@@ -15,11 +15,21 @@
       "bundleIdentifier": "com.y.aimultiopen.new",
       "developerName": "Y",
       "subtitle": "控制器 新版",
-      "localizedDescription": "AIDKnew 0.00.38 build38，累积 0.00.20-0.00.38：多开改名与单独胶囊、方形图标、动图完整显示、名字尾部省略、副行三态、卡片名字行不裁切、清空备注回落默认名、改名避重不分大小写、批量管理、低频折叠、头像方图校验。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 b9c4e69e9c67220749b8803e25410e0af9f311ff98e10f22ac24e18743774f74。未真机验。",
+      "localizedDescription": "AIDKnew 0.00.90 build90，累积至0.00.90的更新（设置手风琴等），未含0.00.91-0.00.96。XCTest 148全过。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 3857e9c3c5919858b64424625b24918bb70f0f37aa606af55cf18756c498de83。未真机验。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon-new.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.00.90",
+          "buildVersion": "90",
+          "date": "2026-12-22T06:09:05Z",
+          "versionDate": "2026-12-22T06:09:05Z",
+          "localizedDescription": "AIDKnew 0.00.90 build90，累积至0.00.90的更新（设置手风琴等），未含0.00.91-0.00.96。XCTest 148全过。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 3857e9c3c5919858b64424625b24918bb70f0f37aa606af55cf18756c498de83。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.90/AIDKnew-0.00.90.ipa",
+          "size": 6701327,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.00.38",
           "buildVersion": "38",
@@ -191,11 +201,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.00.38",
-      "versionDate": "2026-12-20T16:39:02Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.38/AIDKnew-0.00.38.ipa",
-      "size": 6136329,
-      "buildVersion": "38"
+      "version": "0.00.90",
+      "versionDate": "2026-12-22T06:09:05Z",
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.90/AIDKnew-0.00.90.ipa",
+      "size": 6701327,
+      "buildVersion": "90"
     },
     {
       "name": "ADKQ旧版",

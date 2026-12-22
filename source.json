@@ -15,11 +15,21 @@
       "bundleIdentifier": "com.y.aimultiopen.new",
       "developerName": "Y",
       "subtitle": "控制器 新版",
-      "localizedDescription": "AIDKnew 0.00.90 build90，累积至0.00.90的更新（设置手风琴等），未含0.00.91-0.00.96。XCTest 148全过。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 3857e9c3c5919858b64424625b24918bb70f0f37aa606af55cf18756c498de83。未真机验。",
+      "localizedDescription": "AIDKnew 0.01.04 build104：群聊加载失败修复、头像跳变迟滞（3次/15秒），两专测在 XCTest Index10 共172例内全过；点设置闪退为防御性延后同步IO（无崩溃日志、未定根因、无专测）、白屏为6秒探针单次reload（无专测），这两项只算已进包待真机验，不称已修好。另含元素1%极端尺寸、顶/底栏缩放不裁、未读点固定12pt、全隐藏空状态区分、恢复默认入口、反馈服务端回执解析、界面尺寸（interfaceSizes）进备份导入。明示未含：面板位置/隐藏标记不进备份（只interfaceSizes进备份，位置本机留存）、自定义坐标不进备份不同步、反馈不称邮件已到达。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 8dd338587e940c1e434e206e6c4baea01ebdfb578311e60675ee213f3070b5f0。未真机验。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon-new.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.01.04",
+          "buildVersion": "104",
+          "date": "2026-12-22T15:52:52Z",
+          "versionDate": "2026-12-22T15:52:52Z",
+          "localizedDescription": "AIDKnew 0.01.04 build104：群聊加载失败修复、头像跳变迟滞（3次/15秒），两专测在 XCTest Index10 共172例内全过；点设置闪退为防御性延后同步IO（无崩溃日志、未定根因、无专测）、白屏为6秒探针单次reload（无专测），这两项只算已进包待真机验，不称已修好。另含元素1%极端尺寸、顶/底栏缩放不裁、未读点固定12pt、全隐藏空状态区分、恢复默认入口、反馈服务端回执解析、界面尺寸（interfaceSizes）进备份导入。明示未含：面板位置/隐藏标记不进备份（只interfaceSizes进备份，位置本机留存）、自定义坐标不进备份不同步、反馈不称邮件已到达。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 8dd338587e940c1e434e206e6c4baea01ebdfb578311e60675ee213f3070b5f0。未真机验。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.01.04/AIDKnew-0.01.04.ipa",
+          "size": 6859957,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.00.90",
           "buildVersion": "90",
@@ -201,11 +211,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.00.90",
-      "versionDate": "2026-12-22T06:09:05Z",
-      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.00.90/AIDKnew-0.00.90.ipa",
-      "size": 6701327,
-      "buildVersion": "90"
+      "version": "0.01.04",
+      "versionDate": "2026-12-22T15:52:52Z",
+      "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.01.04/AIDKnew-0.01.04.ipa",
+      "size": 6859957,
+      "buildVersion": "104"
     },
     {
       "name": "ADKQ旧版",

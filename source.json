@@ -15,11 +15,21 @@
       "bundleIdentifier": "com.y.aimultiopen.new",
       "developerName": "Y",
       "subtitle": "控制器 新版",
-      "localizedDescription": "AIDKnew 0.01.36 build1124：累积0.01.05–0.01.36更新（左栏/群聊框偏移与群聊按钮独立元素、个人卡云端回填与邮箱打码、反馈中继幂等队列、visibleName、原地改名、60字素上限、界面微调、清洗严口径与deviceLayout备份、GM服务端UID校验、元素注册表27键、设置内可调、全开放防自锁A案、未读漏触发修复、备份定版、设置打开动画保留关闭无动画、头像稳住）。XCTest 215例0失败。设置闪退无崩溃日志根因未定位，不称已修；账号列表空/群聊401随包待真机验。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 00ad65fc37c9be21010e6d90b02315ac39fac2d4e0380d9445841d3c9e4088c9。未真机验。",
+      "localizedDescription": "AIDKnew 0.01.77 build1165：设置页闪退根治方向（SettingsView 拆分，治设置与点我同根因的深层递归栈溢出）、WebChatView 与 SettingsView 类型检查超时拆分修复、群聊 token 到期前120秒续期与401强制刷新重试、匿名发送不跳登录、昵称云端回填、首页logo与我贴边和刷新移右、翻译功能移除、动态头像现码真播。XCTest 235例0失败（Appcircle第7次构建 5f5709e2）。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 1d3adaae558fc3a0a5c3ee0fdcf9fecb7c387c7583bc7f48b9d82bb626113006。未真机验，设置闪退是否真治好等真机点设置与点我各验一次。",
       "iconURL": "https://raw.githubusercontent.com/tyss520/ADKQ-Releases/main/icon-new.png",
       "tintColor": "5b5bd6",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.01.77",
+          "buildVersion": "1165",
+          "date": "2026-12-25T03:55:12Z",
+          "versionDate": "2026-12-25T03:55:12Z",
+          "localizedDescription": "AIDKnew 0.01.77 build1165：设置页闪退根治方向（SettingsView 拆分，治设置与点我同根因的深层递归栈溢出）、WebChatView 与 SettingsView 类型检查超时拆分修复、群聊 token 到期前120秒续期与401强制刷新重试、匿名发送不跳登录、昵称云端回填、首页logo与我贴边和刷新移右、翻译功能移除、动态头像现码真播。XCTest 235例0失败（Appcircle第7次构建 5f5709e2）。未签名 IPA，全能签自签，旧版封存隔离。SHA-256 1d3adaae558fc3a0a5c3ee0fdcf9fecb7c387c7583bc7f48b9d82bb626113006。未真机验，设置闪退是否真治好等真机点设置与点我各验一次。",
+          "downloadURL": "https://github.com/tyss520/ADKQ-Releases/releases/download/aidknew-ios-0.01.77/AIDKnew-0.01.77.ipa",
+          "size": 5284074,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.01.36",
           "buildVersion": "1124",
